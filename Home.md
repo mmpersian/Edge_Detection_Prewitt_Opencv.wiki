@@ -1,6 +1,6 @@
 Welcome to the Edge_Detection_Prewitt_Opencv wiki!
 
-Sobel and Prewitt are used extensively for detecting edges in image processing.
+Sobel and Prewitt are used extensively for detecting edges in image processing. This is a simple example to demonstrate sobel and prewitt filter by opencv version 3.4.3
 
 ### License:
 Free.
